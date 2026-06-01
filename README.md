@@ -72,7 +72,6 @@ print(me.motto())
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **ML / AI Frameworks**
 
@@ -106,12 +105,10 @@ print(me.motto())
 
 <div align="center">
 
-<a href="https://github.com/therealgame">
+<a href="https://github.com/therealgame/Campus-Wifi-Simulator">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=therealgame&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 </a>
-<a href="https://github.com/therealgame">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=therealgame&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
+
 
 </div>
 
